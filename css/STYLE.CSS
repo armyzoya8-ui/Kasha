@@ -1,0 +1,106 @@
+header {
+    min-height: 150px;
+    background: linear-gradient(to right,pink, purple, lightblue);
+    color: white;
+    padding: 2rem;
+    display: flex;
+
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+header h2 {
+    font-size: 5.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+header p {
+    font-size: 30px;
+    margin-bottom: 2rem;
+}
+
+
+header .btn {
+    font-size: 1.2rem;
+    padding: 0.75rem 2rem;
+}
+
+
+.card img {
+    object-fit: cover;
+    height: 500px;
+}
+
+
+.Schedule .grid {
+    display: grid;
+    grid-template-columns: 2fr;
+    gap: 4rem;
+    background: #f8f9fa;
+    padding: 2.5rem;
+    border-radius: 8px;
+}
+
+.Schedule .grid div {
+    padding: 0.5rem;
+    border-bottom: 3px solid #ddd;
+}
+
+
+@media (min-width: 768px) {
+    .Schedule .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+.card.border-primary {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.card.border-primary:hover {
+    transform: scale(2.08);
+}
+
+
+form {
+    background: plum;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+form .btn {
+    width: 100%;
+}
+.Schedule.grid{
+    display: grid;
+    grid-template-columns: 2fr; 
+    gap: 2rem;
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 9px;
+}
+.Schedule .grid div{padding: 1rem;
+    border-bottom: #ddd;
+
+
+}
+@media(min-width:700px)
+{
+    .Schedule.grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.card.border-primary{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.card.border-primary:hover{
+    transform: scale(1.08);
+}
